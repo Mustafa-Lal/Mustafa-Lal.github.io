@@ -72829,14 +72829,15 @@ q.f=!1
 p=j.d
 q.r=A.ag(B.c.ag(255*B.c.bZ(r,0,1)),p.q()>>>16&255,p.q()>>>8&255,p.q()&255).gt()
 a.ll(s,q)}r=j.b
-if(r<1){$.aa()
+if(r>0&&j.c<1){$.aa()
 o=A.bg()
 o.b=B.bo
 o.f=!1
 o.c=i*0.035
 o.d=B.M4
 o.e=B.M5
-o.r=j.d.gt()
+p=j.d
+o.r=A.ag(B.c.ag(255*B.c.bZ(1-j.c,0,1)),p.q()>>>16&255,p.q()>>>8&255,p.q()&255).gt()
 n=B.c.bZ(r,0,1)
 i=j.r
 if(i==null){i=A.S(new A.xa(new A.HD(s,!1,A.c([],t.sp))),t.WO.h("o.E"))
@@ -73442,13 +73443,13 @@ $S:494}
 A.aij.prototype={
 $2(a,b){var s,r,q,p,o,n,m=null,l=this.a.d.x
 l===$&&A.a()
-s=B.bG.a_(A.D5(l,0,0.55))
-r=B.bE.a_(A.D5(l,0.48,0.63))
-q=B.bE.a_(A.D5(l,0.7,0.86))
-p=B.bE.a_(A.D5(l,0.76,0.86))
-o=B.bE.a_(A.D5(l,0.7,0.77))
-n=B.Bb.a_(A.D5(l,0.75,1))
-return A.iO(B.aU,A.c([A.r3(A.ang(new A.ei(new A.aL(1/0,1/0,A.je(m,m,m,A.alX(),B.M),m),m),16-15*n),o),A.mU(A.r3(A.ang(new A.ei(new A.aL(150,124.55000000000001,A.je(m,m,m,new A.qM(s,r,B.j,m),B.M),m),m),1-0.92*q),1-p),m,m)],t.p),B.a_,B.fN)},
+s=B.Bb.a_(A.D5(l,0,0.44))
+r=B.B8.a_(A.D5(l,0.32,0.52))
+q=B.aV.a_(A.D5(l,0.55,0.8))
+p=B.B8.a_(A.D5(l,0.58,0.78))
+o=B.B8.a_(A.D5(l,0.55,0.76))
+n=B.aV.a_(A.D5(l,0.55,1))
+return A.iO(B.aU,A.c([A.r3(A.ang(new A.ei(new A.aL(1/0,1/0,A.je(m,m,m,A.alX(),B.M),m),m),Math.pow(4.5,1-n)),o),A.mU(A.r3(A.ang(new A.ei(new A.aL(150,124.55000000000001,A.je(m,m,m,new A.qM(s,r,B.j,m),B.M),m),m),Math.pow(0.45,q)),1-p),m,m)],t.p),B.a_,B.fN)},
 $S:495}
 A.Og.prototype={
 I(a){var s=null
@@ -77842,7 +77843,7 @@ B.hP=new A.aD(25e4)
 B.BI=new A.aD(28e4)
 B.aQ=new A.aD(3e5)
 B.BJ=new A.aD(3e6)
-B.BK=new A.aD(3e7)
+B.BK=new A.aD(2e6)
 B.lv=new A.aD(35e4)
 B.lw=new A.aD(375e3)
 B.BL=new A.aD(4e4)
